@@ -315,7 +315,9 @@ export default function Luxuria() {
                   </a>
                 </div>
                 <p className="text-white text-sm">
-                  Premium apartments for those who demand <br />the extraordinary.
+                  Premium apartments for those who demand the extraordinary.
+                  Thoughtfully designed spaces bring comfort and quality to everyday living.
+                  Discover a place to call home with Landmark Infra.
                 </p>
               </div>
 
@@ -361,6 +363,17 @@ export default function Luxuria() {
                       />
                       <span>landmarkluxuria@gmail.com</span>
                     </a>
+                  </li>
+                  <li className="text-white">
+                    <h6 className="flex items-center gap-3 font-semibold mb-1">
+                      <MapPin aria-hidden="true" className="w-3.5 h-3.5 shrink-0" />
+                      Office Address
+                    </h6>
+                    <address className="ml-[26px] not-italic leading-relaxed">
+                      1ST FLOOR, CTS No - 414 / FF-3 &amp; FF-4, JOLAD<br />
+                      ENCLAVE, Keshwapur, Beside SBI Main Branch, Ward no<br />
+                      1, Kusugal, Dharwad, Karnataka, 580023
+                    </address>
                   </li>
                 </ul>
               </div>

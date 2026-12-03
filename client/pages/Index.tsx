@@ -731,8 +731,8 @@ export default function Index() {
                 {
                   icon: MapPin,
                   title: "Office Address",
-                  value: "K-NEXUS shop no. 205 at SECOND Floor, Keshwapur, Kusugal Road Hubballi-580023.",
-                  link: "https://www.google.com/maps/search/?api=1&query=Keshwapur+Hubli",
+                  value: "1ST FLOOR, CTS No - 414 / FF-3 & FF-4, JOLAD ENCLAVE, Keshwapur, Beside SBI Main Branch, Ward no 1, Kusugal, Dharwad, Karnataka, 580023",
+                  link: "https://www.google.com/maps/search/?api=1&query=1ST+FLOOR%2C+CTS+No+414+FF-3+FF-4%2C+JOLAD+ENCLAVE%2C+Keshwapur%2C+Beside+SBI+Main+Branch%2C+Ward+no+1%2C+Kusugal%2C+Dharwad%2C+Karnataka+580023",
                 },
               ].map((contact, i) => {
                 const Icon = contact.icon;
@@ -793,8 +793,10 @@ export default function Index() {
                     />
                   </a>
                 </div>
-                <p className="text-ehite text-sm">
-                  Premium apartments for those who demand <br />the extraordinary.
+                <p className="text-white text-sm">
+                  Premium apartments for those who demand the extraordinary.
+                  Thoughtfully designed spaces bring comfort and quality to everyday living.
+                  Discover a place to call home with Landmark Infra.
                 </p>
               </div>
 
@@ -843,6 +845,15 @@ export default function Index() {
                       <span>landmarkluxuria@gmail.com</span>
                     </a>
                   </li>
+                  <li className="text-white">
+                    <h6 className="flex items-center gap-3 font-semibold mb-1">
+                      <MapPin aria-hidden="true" className="w-3.5 h-3.5 shrink-0" />
+                      Office Address
+                    </h6>
+                    <address className="ml-[26px] not-italic leading-relaxed">
+                      1ST FLOOR, CTS No - 414 / FF-3 &amp; FF-4, JOLAD ENCLAVE, Keshwapur, Beside SBI Main Branch, Ward no 1, Kusugal, Dharwad, Karnataka, 580023
+                    </address>
+                  </li>
                 </ul>
               </div>
 
@@ -869,9 +880,9 @@ export default function Index() {
                   href="https://www.spitel.com/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-gold-400 transition underline"
+                  className="hover:text-gold-400 transition "
                 >
-                  Spitel
+                  Spitel Pvt. Ltd.
                 </a>
               </p>
             </div>
