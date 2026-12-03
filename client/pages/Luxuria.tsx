@@ -349,7 +349,7 @@ export default function Luxuria() {
                         alt="Phone"
                         className="w-3.5 h-3.5 object-contain"
                       />
-                      <span>+91 934 340 4424</span>
+                      <span>+91 93434 04424</span>
                     </a>
                   </li>
                   <li>
