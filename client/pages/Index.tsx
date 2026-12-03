@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Menu, X, Phone, Mail, MapPin, ArrowRight, Star } from "lucide-react";
 import { motion } from "framer-motion";
+import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 /* import { FaPhone } from "react-icons/fa6";
 import { MdEmail } from "react-icons/md";
 import { MdPolicy } from "react-icons/md"; */
@@ -714,13 +715,19 @@ export default function Index() {
               </h2>
             </div>
 
-            <div className="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto mb-12">
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto mb-12">
               {[
                 {
                   icon: Phone,
                   title: "Phone",
-                  value: "+91 934 340 4424",
+                  value: "+91 93434 04424",
                   link: "tel:+919343404424",
+                },
+                {
+                  icon: WhatsAppIcon,
+                  title: "WhatsApp",
+                  value: "+91 63643 67134",
+                  link: "https://wa.me/916364367134",
                 },
                 {
                   icon: Mail,
@@ -829,7 +836,13 @@ export default function Index() {
                         alt="Phone"
                         className="w-3.5 h-3.5 object-contain"
                       />
-                      <span>+91 934 340 4424</span>
+                      <span>+91 93434 04424</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://wa.me/916364367134" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-white hover:text-gold-400 transition">
+                      <WhatsAppIcon className="w-3.5 h-3.5 shrink-0" />
+                      <span>+91 63643 67134</span>
                     </a>
                   </li>
                   <li>
