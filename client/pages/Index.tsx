@@ -831,11 +831,7 @@ export default function Index() {
                       href="tel:+919343404424"
                       className="flex items-center gap-3 text-white hover:text-gold-400 transition"
                     >
-                      <img
-                        src="/call.png"
-                        alt="Phone"
-                        className="w-3.5 h-3.5 object-contain"
-                      />
+                      <Phone aria-hidden="true" className="w-3.5 h-3.5 shrink-0" />
                       <span>+91 93434 04424</span>
                     </a>
                   </li>
@@ -850,11 +846,7 @@ export default function Index() {
                       href="mailto:landmarkluxuria@gmail.com"
                       className="flex items-center gap-3 text-white hover:text-gold-400 transition"
                     >
-                      <img
-                        src="/email.png"
-                        alt="Email"
-                        className="w-3.5 h-3.5 object-contain"
-                      />
+                      <Mail aria-hidden="true" className="w-3.5 h-3.5 shrink-0" />
                       <span>landmarkluxuria@gmail.com</span>
                     </a>
                   </li>
